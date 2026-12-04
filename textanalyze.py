@@ -31,16 +31,10 @@ def analyze():
         "negative": "НЕГАТИВ"
     }
 
-    comments = {
-        "positive": "Позитивный",
-        "neutral": "Нейтральный",
-        "negative": "Негативный"
-    }
-
     result_label.config(
         text=f"Настроение: {moods[label]}\n"
              f"Уверенность модели: {confidence:.1f}%\n\n"
-             f"{comments[label]}"
+             }"
     )
 
 # Создаём окно
